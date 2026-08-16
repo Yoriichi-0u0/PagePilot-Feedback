@@ -1,0 +1,48 @@
+name: Report a problem
+description: Tell us what failed without sharing document contents.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach sensitive PDFs or include filenames, document text, signatures, student names, or assignment details."
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      options:
+        - Merge
+        - Split
+        - Reorder / Remove
+        - Compress / Optimize
+        - Annotate
+        - Sign / Fill
+        - Website / Other
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: "Example: Safari 27 on macOS"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use non-sensitive example details only.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
